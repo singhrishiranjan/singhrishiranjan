@@ -2,9 +2,11 @@
 
 # Helloooo, I'm Rishi
 
-I'm a BTech CSE undergraduate at **NIT Agartala**, and alongside pursuing Diploma in Data Science and Applications from **IIT Madras**.
+- I'm a BTech CSE undergraduate at **NIT Agartala**, and alongside pursuing Diploma in Data Science and Applications from **IIT Madras**.
 
-My primary focus is **backend engineering and system design**: building, scaling, and operating reliable APIs, data models, and distributed architectures that stay fast and fault-tolerant under real-world load. Other than that, I have hands-on experience across full-stack web apps, Android UI development with Jetpack Compose, and applied machine learning, including classical ML models and deep learning architectures such as CNNs.
+- My primary focus is **backend engineering and system design**: building, scaling, and operating reliable APIs, data models, and distributed architectures that stay fast and fault-tolerant under real-world load.
+
+- Other than that, I have hands-on experience across full-stack web apps, Android UI development with Jetpack Compose, and applied machine learning, including classical ML models and deep learning architectures such as CNNs.
 
 ---
 

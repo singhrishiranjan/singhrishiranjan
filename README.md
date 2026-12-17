@@ -1,12 +1,10 @@
-# Helloooo, I'm Rishi
+<img width="200" alt="Lizard Freck GIF" src="https://github.com/user-attachments/assets/3adc77b9-5e94-4e00-8db0-6a990192226d" />
 
-<img align="right" width="320" alt="Lizard Freck GIF" src="https://github.com/user-attachments/assets/3adc77b9-5e94-4e00-8db0-6a990192226d" />
+# Helloooo, I'm Rishi
 
 I'm a BTech CSE undergraduate at **NIT Agartala**, and alongside pursuing Diploma in Data Science and Applications from **IIT Madras**.
 
 My primary focus is **backend engineering and system design**: building, scaling, and operating reliable APIs, data models, and distributed architectures that stay fast and fault-tolerant under real-world load. Other than that, I have hands-on experience across full-stack web apps, Android UI development with Jetpack Compose, and applied machine learning, including classical ML models and deep learning architectures such as CNNs.
-
-<br clear="right"/>
 
 ---
 

@@ -8,7 +8,7 @@
 
 - Other than that, I have hands-on experience across full-stack web apps, Android UI development with Jetpack Compose, and applied machine learning, including classical ML models and deep learning architectures such as CNNs.
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=singhrishiranjan&layout=donut&langs_count=8&theme=buefy)](https://github-stats-extended.vercel.app/api/top-langs?username=singhrishiranjan&layout=donut&langs_count=8&theme=buefy)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=singhrishiranjan&layout=compact&langs_count=10&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=singhrishiranjan&layout=compact&langs_count=10&theme=light_github)
 
 ---
 

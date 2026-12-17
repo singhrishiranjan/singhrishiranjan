@@ -1,5 +1,6 @@
 # Helloooo, I'm Rishi
 
+<img width="374" height="352" alt="Lizard Freck GIF" src="https://github.com/user-attachments/assets/3adc77b9-5e94-4e00-8db0-6a990192226d" />
 
 
 I'm a BTech CSE undergraduate at **NIT Agartala**, and alongside pursuing Diploma in Data Science and Applications from **IIT Madras**.
